@@ -1,0 +1,56 @@
+<!-- vehicles.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicles</title>
+    <link rel="stylesheet" href="css/vehicles.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+
+<div class="container">
+
+    <h1>Vehicle Management</h1>
+
+    <div class="form-box">
+        <input type="text" id="vehicleNo"
+        placeholder="Vehicle Number">
+
+        <input type="text" id="vehicleType"
+        placeholder="Vehicle Type">
+
+        <button onclick="addVehicle()">
+            Add Vehicle
+        </button>
+    </div>
+
+    <input type="text"
+    id="search"
+    placeholder="Search Vehicle"
+    onkeyup="searchVehicle()">
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Vehicle No</th>
+                <th>Type</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="vehicleTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/vehicles.js"></script>
+
+</body>
+</html>

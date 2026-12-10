@@ -1,0 +1,92 @@
+<!-- alerts.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alerts & Notifications</title>
+<link rel="stylesheet" href="css/alerts.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+
+<div class="container">
+
+    <h1>🔔 Alerts & Notifications</h1>
+
+    <div class="alert-card unread">
+        <div>
+            <h3>Maintenance Alert</h3>
+            <p>Truck TN-01-AB-1234 requires engine service.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="markRead(this)">
+                Mark Read
+            </button>
+
+            <button onclick="deleteAlert(this)">
+                Delete
+            </button>
+        </div>
+    </div>
+
+    <div class="alert-card unread">
+        <div>
+            <h3>Fuel Alert</h3>
+            <p>Truck TN-10-CD-5678 fuel level below 20%.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="markRead(this)">
+                Mark Read
+            </button>
+
+            <button onclick="deleteAlert(this)">
+                Delete
+            </button>
+        </div>
+    </div>
+
+    <div class="alert-card unread">
+        <div>
+            <h3>Driver Alert</h3>
+            <p>Driver Raj exceeded speed limit.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="markRead(this)">
+                Mark Read
+            </button>
+
+            <button onclick="deleteAlert(this)">
+                Delete
+            </button>
+        </div>
+    </div>
+
+    <div class="alert-card unread">
+        <div>
+            <h3>System Notification</h3>
+            <p>Fleet analytics report generated successfully.</p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="markRead(this)">
+                Mark Read
+            </button>
+
+            <button onclick="deleteAlert(this)">
+                Delete
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/alerts.js"></script>
+
+</body>
+</html>

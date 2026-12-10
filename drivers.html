@@ -1,0 +1,55 @@
+<!-- drivers.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drivers</title>
+    <link rel="stylesheet" href="css/drivers.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+
+<div class="container">
+
+<h1>Driver Management</h1>
+
+<div class="form-box">
+
+<input type="text"
+id="driverName"
+placeholder="Driver Name">
+
+<input type="text"
+id="license"
+placeholder="License Number">
+
+<button onclick="addDriver()">
+Add Driver
+</button>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>License</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="driverTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/drivers.js"></script>
+
+</body>
+</html>

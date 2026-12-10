@@ -1,0 +1,77 @@
+<!-- customer-dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>My Fleet | FleetWise</title>
+
+<link rel="stylesheet"
+href="css/customer-dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="customer"></script>
+
+<div class="sidebar">
+
+    <h2>🚚 FleetWise</h2>
+
+    <a href="customer-dashboard.html">Dashboard</a>
+    <a href="my-vehicles.html">My Vehicles</a>
+    <a href="my-tracking.html">My Tracking</a>
+    <a href="support.html">Support</a>
+    <a href="#" onclick="fleetLogout()">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>My Fleet</h1>
+
+<div class="profile" id="profileName">
+Customer
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>My Vehicles</h3>
+<h2 id="vehicleCount">3</h2>
+</div>
+
+<div class="card">
+<h3>Active Trips</h3>
+<h2>1</h2>
+</div>
+
+<div class="card">
+<h3>Upcoming Maintenance</h3>
+<h2>2</h2>
+</div>
+
+<div class="card">
+<h3>My Alerts</h3>
+<h2>1</h2>
+</div>
+
+</div>
+
+<div class="chart-box">
+<canvas id="myFleetChart"></canvas>
+</div>
+
+</div>
+
+<script src="js/customer-dashboard.js"></script>
+
+</body>
+</html>

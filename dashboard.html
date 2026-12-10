@@ -1,0 +1,80 @@
+<!-- dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>Fleet Dashboard</title>
+
+<link rel="stylesheet"
+href="css/dashboard.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+<div class="sidebar">
+
+    <h2>🚚 FleetWise</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="vehicles.html">Vehicles</a>
+    <a href="tracking.html">Tracking</a>
+    <a href="maintenance.html">Maintenance</a>
+    <a href="fuel.html">Fuel</a>
+    <a href="drivers.html">Drivers</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="#" onclick="fleetLogout()">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>Fleet Dashboard</h1>
+
+<div class="profile" id="profileName">
+Admin
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Vehicles</h3>
+<h2>250</h2>
+</div>
+
+<div class="card">
+<h3>Active Vehicles</h3>
+<h2>230</h2>
+</div>
+
+<div class="card">
+<h3>Maintenance Due</h3>
+<h2>12</h2>
+</div>
+
+<div class="card">
+<h3>Alerts</h3>
+<h2>8</h2>
+</div>
+
+</div>
+
+<div class="chart-box">
+<canvas id="fleetChart"></canvas>
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!-- my-vehicles.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Vehicles | FleetWise</title>
+<link rel="stylesheet" href="css/customer-dashboard.css">
+<link rel="stylesheet" href="css/customer-pages.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="customer"></script>
+
+<div class="sidebar">
+
+    <h2>🚚 FleetWise</h2>
+
+    <a href="customer-dashboard.html">Dashboard</a>
+    <a href="my-vehicles.html" class="active">My Vehicles</a>
+    <a href="my-tracking.html">My Tracking</a>
+    <a href="support.html">Support</a>
+    <a href="#" onclick="fleetLogout()">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+<h1>My Vehicles</h1>
+<div class="profile" id="profileName">Customer</div>
+</div>
+
+<div class="container">
+
+    <p class="intro">Vehicles registered under your FleetWise account. Add a vehicle to
+    start tracking it and receiving maintenance alerts for it.</p>
+
+    <div class="form-box">
+        <input type="text" id="vehicleNo" placeholder="Vehicle Number (e.g. TN-01-AB-1234)">
+        <input type="text" id="vehicleType" placeholder="Vehicle Type (e.g. Truck)">
+        <button onclick="addVehicle()">Add Vehicle</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search my vehicles" onkeyup="searchVehicle()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Vehicle No</th>
+                <th>Type</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="vehicleTable"></tbody>
+    </table>
+
+</div>
+
+</div>
+
+<script src="js/my-vehicles.js"></script>
+
+</body>
+</html>

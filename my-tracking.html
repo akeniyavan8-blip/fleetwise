@@ -1,0 +1,46 @@
+<!-- my-tracking.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Tracking | FleetWise</title>
+<link rel="stylesheet" href="css/customer-dashboard.css">
+<link rel="stylesheet" href="css/customer-pages.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="customer"></script>
+
+<div class="sidebar">
+
+    <h2>🚚 FleetWise</h2>
+
+    <a href="customer-dashboard.html">Dashboard</a>
+    <a href="my-vehicles.html">My Vehicles</a>
+    <a href="my-tracking.html" class="active">My Tracking</a>
+    <a href="support.html">Support</a>
+    <a href="#" onclick="fleetLogout()">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+<h1>My Tracking</h1>
+<div class="profile" id="profileName">Customer</div>
+</div>
+
+<div class="container">
+    <p class="intro">Live location and speed for the vehicles on your account.
+    Add a vehicle on the <a href="my-vehicles.html">My Vehicles</a> page to see it tracked here.</p>
+</div>
+
+<div class="cards" id="trackingCards"></div>
+
+</div>
+
+<script src="js/my-tracking.js"></script>
+
+</body>
+</html>

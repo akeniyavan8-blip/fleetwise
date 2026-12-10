@@ -1,0 +1,88 @@
+<!-- fuel.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fuel Management</title>
+
+<link rel="stylesheet" href="css/fuel.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+
+<div class="container">
+
+<h1>⛽ Fuel Management</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Fuel Used</h3>
+<h2>12,500 L</h2>
+</div>
+
+<div class="card">
+<h3>Monthly Cost</h3>
+<h2>₹8,40,000</h2>
+</div>
+
+<div class="card">
+<h3>Average Mileage</h3>
+<h2>8.5 km/L</h2>
+</div>
+
+</div>
+
+<div class="table-box">
+
+<h2>Fuel Consumption</h2>
+
+<table>
+
+<tr>
+<th>Vehicle</th>
+<th>Date</th>
+<th>Fuel (L)</th>
+<th>Cost</th>
+</tr>
+
+<tr>
+<td>TN-01-AB-1234</td>
+<td>10/07/2026</td>
+<td>80</td>
+<td>₹7,200</td>
+</tr>
+
+<tr>
+<td>TN-10-CD-5678</td>
+<td>11/07/2026</td>
+<td>95</td>
+<td>₹8,550</td>
+</tr>
+
+<tr>
+<td>TN-22-EF-9876</td>
+<td>12/07/2026</td>
+<td>70</td>
+<td>₹6,300</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="chart-box">
+<canvas id="fuelChart"></canvas>
+</div>
+
+</div>
+
+<script src="js/fuel.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!-- tracking.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fleet Tracking</title>
+<link rel="stylesheet" href="css/tracking.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="admin"></script>
+
+
+<div class="container">
+
+    <h1>🚚 Real-Time Fleet Tracking</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Truck TN-01-AB-1234</h3>
+            <p>Location: Chennai</p>
+            <p>Speed: <span id="speed1">60</span> km/h</p>
+            <span class="active">Active</span>
+        </div>
+
+        <div class="card">
+            <h3>Truck TN-10-CD-5678</h3>
+            <p>Location: Coimbatore</p>
+            <p>Speed: <span id="speed2">55</span> km/h</p>
+            <span class="active">Active</span>
+        </div>
+
+        <div class="card">
+            <h3>Truck TN-22-EF-9876</h3>
+            <p>Location: Madurai</p>
+            <p>Speed: <span id="speed3">50</span> km/h</p>
+            <span class="active">Active</span>
+        </div>
+
+    </div>
+
+    <div class="history">
+        <h2>Route History</h2>
+
+        <table>
+            <tr>
+                <th>Vehicle</th>
+                <th>Source</th>
+                <th>Destination</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>TN-01-AB-1234</td>
+                <td>Chennai</td>
+                <td>Vellore</td>
+                <td>In Transit</td>
+            </tr>
+
+            <tr>
+                <td>TN-10-CD-5678</td>
+                <td>Coimbatore</td>
+                <td>Salem</td>
+                <td>In Transit</td>
+            </tr>
+
+            <tr>
+                <td>TN-22-EF-9876</td>
+                <td>Madurai</td>
+                <td>Trichy</td>
+                <td>In Transit</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="js/tracking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!-- support.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support | FleetWise</title>
+<link rel="stylesheet" href="css/customer-dashboard.css">
+<link rel="stylesheet" href="css/customer-pages.css">
+</head>
+<body>
+
+<script src="js/auth-guard.js" data-role="customer"></script>
+
+<div class="sidebar">
+
+    <h2>🚚 FleetWise</h2>
+
+    <a href="customer-dashboard.html">Dashboard</a>
+    <a href="my-vehicles.html">My Vehicles</a>
+    <a href="my-tracking.html">My Tracking</a>
+    <a href="support.html" class="active">Support</a>
+    <a href="#" onclick="fleetLogout()">Logout</a>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+<h1>Support</h1>
+<div class="profile" id="profileName">Customer</div>
+</div>
+
+<div class="support-grid">
+
+    <div class="container">
+        <h2>Send us a message</h2>
+
+        <form id="supportForm" class="support-form">
+
+            <input type="text" id="supportName" placeholder="Your Name">
+            <input type="email" id="supportEmail" placeholder="Your Email">
+            <input type="text" id="supportSubject" placeholder="Subject">
+            <textarea id="supportMessage" placeholder="How can we help?"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+            <div class="confirm-msg" id="confirmMsg">
+                Thanks — your message has been sent. Our team typically replies within one business day.
+            </div>
+
+        </form>
+    </div>
+
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+            <h4>How do I add a vehicle to my account? <span>+</span></h4>
+            <p>Go to My Vehicles from the sidebar and enter the vehicle number and type.
+            It will immediately appear on your My Tracking page.</p>
+        </div>
+
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+            <h4>Why can't I see admin fleet data? <span>+</span></h4>
+            <p>Customer accounts only show vehicles and trips linked to your own account,
+            not the full fleet. This keeps other customers' data private.</p>
+        </div>
+
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+            <h4>How quickly will support respond? <span>+</span></h4>
+            <p>We aim to respond to all messages within one business day.</p>
+        </div>
+
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+            <h4>How do I reset my password? <span>+</span></h4>
+            <p>Password reset isn't available yet in this preview. Contact support using
+            the form and we'll assist you directly.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="js/support.js"></script>
+
+</body>
+</html>

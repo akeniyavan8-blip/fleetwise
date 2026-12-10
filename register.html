@@ -1,0 +1,54 @@
+<!-- register.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FleetWise Register</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+<div class="register-box">
+    <h2>Create Account</h2>
+
+    <form id="registerForm">
+
+        <input type="text" id="name"
+        placeholder="Full Name">
+
+        <input type="email" id="email"
+        placeholder="Email">
+
+        <input type="tel" id="phone"
+        placeholder="Phone Number">
+
+        <input type="password" id="password"
+        placeholder="Password">
+
+        <input type="password" id="confirm"
+        placeholder="Confirm Password">
+
+        <div id="strength"></div>
+
+        <label class="terms-check">
+            <input type="checkbox" id="agreeTerms" required>
+            I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a>
+        </label>
+
+        <button type="submit">
+            Register
+        </button>
+
+        <p>
+            Already have an account?
+            <a href="customer-login.html">Login</a>
+        </p>
+
+    </form>
+</div>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>
